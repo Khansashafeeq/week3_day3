@@ -1,0 +1,40 @@
+Query 1: SELECT * FROM students ORDER BY name ASC;
+
+- Retrieves all columns (*) from the students table.
+- Orders the results by the name column in ascending (ASC) order.
+
+Query 2: SELECT * FROM students ORDER BY name DESC;
+
+- Retrieves all columns (*) from the students table.
+- Orders the results by the name column in descending (DESC) order.
+
+Query 3: SELECT * FROM students WHERE city = 'New York' AND grade = 'A';
+
+- Retrieves all columns (*) from the students table.
+- Filters the results to only include rows where the city is 'New York' and the grade is 'A'.
+
+*Query 4: SELECT COUNT(*) FROM students;*
+
+- Retrieves the count of rows in the students table.
+
+Condition Queries
+
+- Used to filter data based on specific conditions.
+- Typically used with the WHERE clause.
+
+Common Condition Operators
+
+- =: Equal to
+- != or <>: Not equal to
+- >, <, >= , <=: Greater than, less than, greater than or equal to, less than or equal to
+- IN: Matches any value in a list
+- BETWEEN: Matches any value within a range
+- LIKE: Matches a pattern in a string
+- IS NULL or IS NOT NULL: Checks for null or non-null values
+
+Logical Operators
+
+- AND: Combines multiple conditions; all conditions must be true.
+- OR: Combines multiple conditions; at least one condition must be true.
+- NOT: Negates a condition.
+
